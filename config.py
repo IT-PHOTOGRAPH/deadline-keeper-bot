@@ -5,7 +5,7 @@ import os
 from datetime import timedelta
 from zoneinfo import available_timezones
 
-BOT_TOKEN = api_token
+BOT_TOKEN = (os.getenv("BOT_TOKEN") or api_token).strip()
 DB_PATH = os.getenv("DB_PATH", "deadlines.db")
 DEFAULT_TZ = os.getenv("DEFAULT_TZ", "Asia/Yekaterinburg")
 
